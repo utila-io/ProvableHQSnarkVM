@@ -14,6 +14,7 @@
 // limitations under the License.
 
 mod bytes;
+mod from_scalars;
 mod serialize;
 mod string;
 mod try_from;
